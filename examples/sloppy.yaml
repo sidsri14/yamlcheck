@@ -1,0 +1,8 @@
+import yaml
+data = yaml.load(open("config.yaml"))
+value: !!python/object:os.system [echo pwned]
+a: &x [1]
+b: *x
+c: *x
+d: *x
+# EXAMPLE ONLY - DO NOT USE

@@ -1,0 +1,31 @@
+{
+  "name": "yamlcheck",
+  "version": "0.1.0",
+  "description": "Audit YAML-handling text for unsafe deserialization: unguarded loads, python/ruby object tags, anchor bombs",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "yamlcheck": "bin/yamlcheck.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "yaml",
+    "deserialization",
+    "security",
+    "audit",
+    "linter"
+  ],
+  "license": "MIT",
+  "author": "Siddharth Srivastava"
+}
